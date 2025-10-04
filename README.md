@@ -13,11 +13,14 @@ Official veon online store
         <h1>Welcome to Veon</h1>
         <nav>
             <a href="#">Home</a>
-            <a href="#">Products</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
-        </nav>
+            </nav>
     </header>
+
+</body>
+</html>
+
+        WE ARE STARTING SOON
+        STAY TUNED!!
 
 </body>
 </html>
